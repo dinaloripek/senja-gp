@@ -1,0 +1,31 @@
+/* Senja GP page shell: a centred stage on a dusk backdrop. */
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #2a2140 0%, #59324f 55%, #8a4a3c 100%);
+  font-family: system-ui, sans-serif;
+}
+#stage {
+  text-align: center;
+  padding: 18px;
+}
+#game {
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+  background: #7fa653;
+}
+#hint {
+  color: #f0e6d2;
+  font-size: 14px;
+  margin: 12px 0 0;
+}
